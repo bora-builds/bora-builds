@@ -1,4 +1,4 @@
-### Hey, I'm Bora.
+### Hey there.
 
 I build things to see how they work: security tools, servers and AI on my own machine.
 
