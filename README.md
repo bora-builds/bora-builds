@@ -1,6 +1,6 @@
-### Hey there.
+### I build things to see how they work.
 
-I build things to see how they work: security tools, servers and AI on my own machine.
+Security tools, servers and AI on my own machine.
 
 - [laocoon](https://github.com/bora-builds/laocoon): a trap for password stealers on Linux
 - [codex-bridge](https://github.com/bora-builds/codex-bridge): lets Claude ask Codex for help
